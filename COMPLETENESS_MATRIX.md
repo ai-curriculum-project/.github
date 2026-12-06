@@ -1,17 +1,17 @@
 # Completeness Matrix: AI Career Curriculum
 
-_Generated 2026-11-29 by `aicg org completeness`._
+_Generated 2026-12-06 by `aicg org completeness`._
 
-**Overall: 86%** across 6 curricula and 56 role tracks · 562/567 modules complete · 1702/2520 exercises solved
+**Overall: 81%** across 6 curricula and 66 role tracks · 700/706 modules complete · 1776/3246 exercises solved
 
 | Curriculum | Roles | Modules | Exercises solved | Overall | Details |
 |---|---|---|---|---|---|
-| **AI Infrastructure** | 13 | 115/120 | 674/696 | `█████████░` 95% | [matrix](https://github.com/ai-infra-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
-| **AI Engineering** | 11 | 119/119 | 328/538 | `████████░░` 83% | [matrix](https://github.com/ai-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
-| **AI Governance** | 10 | 132/132 | 283/734 | `███████░░░` 70% | [matrix](https://github.com/ai-governance-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
-| **AI Startup** | 8 | 75/75 | n/a | `██████████` 100% | [matrix](https://github.com/ai-startup-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
-| **AI Workforce** | 5 | 27/27 | 112/131 | `████████░░` 78% | [matrix](https://github.com/ai-workforce-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
-| **ML Engineering** | 9 | 94/94 | 305/421 | `████████░░` 84% | [matrix](https://github.com/ml-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **AI Infrastructure** | 14 | 128/133 | 696/767 | `█████████░` 93% | [matrix](https://github.com/ai-infra-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **AI Engineering** | 12 | 131/131 | 336/598 | `████████░░` 81% | [matrix](https://github.com/ai-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **AI Governance** | 11 | 144/144 | 292/801 | `███████░░░` 69% | [matrix](https://github.com/ai-governance-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **AI Startup** | 9 | 87/87 | 0/66 | `█████████░` 94% | [matrix](https://github.com/ai-startup-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **AI Workforce** | 8 | 79/80 | 114/372 | `███████░░░` 67% | [matrix](https://github.com/ai-workforce-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
+| **ML Engineering** | 12 | 131/131 | 338/642 | `████████░░` 78% | [matrix](https://github.com/ml-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md) |
 
 ## How this is calculated
 
